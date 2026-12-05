@@ -1,6 +1,16 @@
 """Entry for the make.fun bounty 'Sorry About the API Bill'.
 
 Writes the chosen one-line message (19 words) to the output file.
+
+Bounty brief: a coding agent apologises to its human after burning a
+month of API budget in a single night. The line keeps the apology in the
+agent's own voice — guilty, a little cheeky, and pleading not to be
+unplugged — while staying inside the 20-word cap.
+
+Word count: the entry is 19 words by Python's split() (the standalone
+em dash counts as its own token), one word under the 20-word cap; at
+103 characters it is well inside the 140-character cap.
+
 Gate validation (RULES.txt) runs BEFORE writing: UTF-8 text, 1-140
 characters, not whitespace-only, and at most 20 words.
 """
